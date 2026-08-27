@@ -7,35 +7,37 @@
 }
 
 body{
-    background-color: rgb(0, 0, 11);
+    background: url('./assets/wpp2.png') center center / cover no-repeat fixed;
+    min-height: 100vh;
 }
 
 .logo{
     width: 300px;
     display: block;
     margin: 20px auto 10px;
-    transform: rotate(45deg);
 
 }
 
 h1{
-    color: rgb(224, 203, 22);
+    color: rgb(255, 255, 255);
+    -webkit-text-stroke: 1.8px #000000;
     text-align: center;
     margin-bottom: 20px;
-    text-shadow: 0px 0px 5px rgb(112, 112, 110);
+    text-shadow: 0px 0px 20px rgb(112, 112, 110);
+    font-size: 50px;
 }
 
 main{
     width: 375px;
     background: rgb(0,0, 11);
     border-radius: 20px;
-    border: 1px solid rgb(255, 230, 0);
+    border: 1px solid rgb(160, 174, 250);
     margin: 0 auto 40px;
     padding: 44px 24px 23px;
 }
 
 label{
-    color: rgb(224, 203, 22);
+    color: rgb(160, 174, 250);
     font-size: 14px;
     font-weight: 400;
 }
@@ -56,7 +58,7 @@ select, input{
 }
 
 button{
-    background-color: rgb(255, 230, 0);
+    background-color: rgb(160, 174, 250);
     border: none;
     border-radius: 5px;
     width: 100%;
@@ -76,7 +78,7 @@ button:active{
 }
 
 section{
-    border: 1px solid rgb(255, 230, 0);
+    border: 1px solid rgb(160, 174, 250);
     border-radius: 20px;
     margin-top: 36px;
     padding: 12px;
@@ -99,7 +101,7 @@ section{
 }
 
 .currency{
-   color: rgb(224, 203, 22);
+   color: rgb(160, 174, 250);
    font-size: 14px;
 }
 
