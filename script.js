@@ -29,7 +29,8 @@ function convertCurrency() {
     if (currencySelect.value == "BTC") {
         currencyValueConverted.innerHTML = new Intl.NumberFormat("en-US", {
             style: "currency",
-            currency: "BTC"
+            currency: "BTC",
+            maximumFractionDigits: 8
         }).format(inputCurrencyValue / bitcoinToday);
     }
 
