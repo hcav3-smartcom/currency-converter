@@ -117,6 +117,23 @@ section{
     height: 30px;
 }
 
+button:disabled{
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.rate-info{
+    color: rgb(160, 174, 250);
+    font-size: 12px;
+    text-align: center;
+    margin-top: 16px;
+    min-height: 16px;
+}
+
+.rate-info.error{
+    color: #ff8a8a;
+}
+
 /* Responsividade: telas pequenas (celulares) */
 @media (max-width: 480px) {
     .logo {
